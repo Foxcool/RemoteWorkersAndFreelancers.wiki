@@ -22,4 +22,4 @@
 ### [[angel.co (https://angel.co)|angel.co]]
 ### [[CoderWall (https://coderwall.com/jobs)|CoderWall]]
 ### [[ycombinator (https://news.ycombinator.com/jobs)|ycombinator]]
-###[[remotive.io (http://jobs.remotive.io/?category=engineering)|remotive.io]]
+### [[remotive.io (http://jobs.remotive.io/?category=engineering)|remotive.io]]

@@ -1,5 +1,6 @@
 # Ссылки
 * [Блог](http://darkfox.info)
+* [Telegram канал](https://t.me/darkfox_info)
 
 # Telegram чаты
 
